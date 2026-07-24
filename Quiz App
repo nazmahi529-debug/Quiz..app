@@ -1,0 +1,74 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://quizzproje.netlify.app/
+Subject: Quiz App
+Date: Sat, 25 Jul 2026 03:52:11 +0530
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--Xoxq3pqBNv8iDsMzWXVz5KiE2VRAnC6tg2C445YdBH----"
+
+
+------MultipartBoundary--Xoxq3pqBNv8iDsMzWXVz5KiE2VRAnC6tg2C445YdBH----
+Content-Type: text/html
+Content-ID: <frame-A0C87F30553A441964F37A43CC07934C@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://quizzproje.netlify.app/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz App</title>
+
+<link rel="stylesheet" href="https://quizzproje.netlify.app/style.css">
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+<h1>Quiz App</h1>
+
+<div id="question" class="question">What does HTML stand for?</div>
+
+<div id="answers" class="answers"><button>Hyper Text Markup Language</button><button>High Text Machine Language</button><button>Home Tool Markup Language</button><button>Hyper Transfer Markup Language</button></div>
+
+<button id="nextBtn" style="display: none;">Next</button>
+
+<p id="score"></p>
+
+</div>
+
+
+
+
+</body></html>
+------MultipartBoundary--Xoxq3pqBNv8iDsMzWXVz5KiE2VRAnC6tg2C445YdBH----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://quizzproje.netlify.app/style.css
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+body { background: rgb(240, 244, 255); display: flex; justify-content: center; align-items: center; height: 100vh; padding: 20px; }
+
+.quiz-container { background: rgb(255, 255, 255); padding: 30px; border-radius: 12px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 15px; width: 100%; max-width: 500px; }
+
+h1 { text-align: center; margin-bottom: 20px; }
+
+.question { font-size: 20px; margin-bottom: 20px; }
+
+.answers button { display: block; width: 100%; padding: 12px; margin: 10px 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: rgb(79, 70, 229); color: white; border-radius: 8px; cursor: pointer; }
+
+.answers button:hover { background: rgb(55, 48, 163); }
+
+#nextBtn { width: 100%; padding: 12px; margin-top: 20px; background: green; color: white; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 8px; cursor: pointer; }
+
+#score { text-align: center; margin-top: 20px; font-size: 18px; font-weight: bold; }
+
+@media (max-width: 600px) {
+  .quiz-container { padding: 20px; }
+  .question { font-size: 18px; }
+}
+------MultipartBoundary--Xoxq3pqBNv8iDsMzWXVz5KiE2VRAnC6tg2C445YdBH------
